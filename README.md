@@ -42,7 +42,7 @@
 ```
 interactive-dashboard-pbi-bonduelle/
 ├── README.md
-├── dashboard.pdf
+├── SI-SO-Stock-Bonduelle.pdf
 ```
 
 ## Примечание
